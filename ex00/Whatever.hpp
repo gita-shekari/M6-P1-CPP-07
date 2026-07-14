@@ -6,7 +6,7 @@
 /*   By: gshekari <gshekari@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/10 17:55:47 by gshekari          #+#    #+#             */
-/*   Updated: 2026/07/14 18:37:25 by gshekari         ###   ########.fr       */
+/*   Updated: 2026/07/14 18:58:48 by gshekari         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,5 +23,11 @@ void swap(T& a, T& b)
 	a = b;
 	b = temp;
 }
-
+template <typename T>
+T min(T& a, T& b)
+{
+	if(a <= b)
+		return a;
+	return b;
+}
 #endif

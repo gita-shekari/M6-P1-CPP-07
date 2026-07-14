@@ -6,7 +6,7 @@
 /*   By: gshekari <gshekari@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/10 17:54:50 by gshekari          #+#    #+#             */
-/*   Updated: 2026/07/14 18:53:03 by gshekari         ###   ########.fr       */
+/*   Updated: 2026/07/14 18:57:29 by gshekari         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,8 @@ int main()
 	std::cout << " before swap " << " a : " << a << " b : " << b << std::endl;
 	swap(a,b);
 	std::cout << " after  swap " << " a : " << a << " b : " << b << std::endl;
+	int c = min(a,b);
+	std::cout << "min is : " << c << std::endl;
 
 	std::cout << "\n--- Testing float  ---\n";
 	float x = 42.00f;
