@@ -6,7 +6,7 @@
 /*   By: gshekari <gshekari@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/10 17:54:50 by gshekari          #+#    #+#             */
-/*   Updated: 2026/07/14 18:57:29 by gshekari         ###   ########.fr       */
+/*   Updated: 2026/07/14 19:11:54 by gshekari         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,8 +21,8 @@ int main()
 	std::cout << " before swap " << " a : " << a << " b : " << b << std::endl;
 	swap(a,b);
 	std::cout << " after  swap " << " a : " << a << " b : " << b << std::endl;
-	int c = min(a,b);
-	std::cout << "min is : " << c << std::endl;
+	std::cout << "min is : " << min(a, b) << std::endl;
+	std::cout << "max is : " << max(a, b) << std::endl;
 
 	std::cout << "\n--- Testing float  ---\n";
 	float x = 42.00f;
@@ -30,8 +30,10 @@ int main()
 	std::cout << " before swap " << " x : " << x << " y : " << y << std::endl;
 	swap(x,y);
 	std::cout << " after  swap " << " x : " << x << " y : " << y << std::endl;
-
+	std::cout << "min is : " << min(x, y) << std::endl;
+	std::cout << "max is : " << max(x, y) << std::endl;
 	std::cout << "\n--- Testing double  ---\n";
+	
 	double n = 987654321.55;
 	double m = 123456789.44;
 	std::cout << " before swap " << " n : " << n << " m : " << m << std::endl;

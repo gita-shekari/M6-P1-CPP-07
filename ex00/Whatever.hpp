@@ -6,7 +6,7 @@
 /*   By: gshekari <gshekari@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/10 17:55:47 by gshekari          #+#    #+#             */
-/*   Updated: 2026/07/14 18:58:48 by gshekari         ###   ########.fr       */
+/*   Updated: 2026/07/14 19:12:21 by gshekari         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,15 @@ void swap(T& a, T& b)
 template <typename T>
 T min(T& a, T& b)
 {
-	if(a <= b)
+	if(a < b)
+		return a;
+	return b;
+}
+
+template <typename T>
+T max(T& a, T& b)
+{
+	if(a > b)
 		return a;
 	return b;
 }
