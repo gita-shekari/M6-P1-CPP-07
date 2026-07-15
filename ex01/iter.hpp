@@ -1,41 +1,29 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   Whatever.hpp                                       :+:      :+:    :+:   */
+/*   iter.hpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: gshekari <gshekari@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/10 17:55:47 by gshekari          #+#    #+#             */
-/*   Updated: 2026/07/14 19:12:21 by gshekari         ###   ########.fr       */
+/*   Updated: 2026/07/15 19:45:46 by gshekari         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#ifndef WHATEVER_HPP
-#define WHATEVER_HPP
+#ifndef ITER_HPP
+#define ITER_HPP
 
 #include <iostream>
 #include <iomanip>
 
-template <typename T>
-void swap(T& a, T& b)
+template <typename T, typename F>
+void iter(T* arr, const size_t len, F func)
 {
-	T temp = a;
-	a = b;
-	b = temp;
-}
-template <typename T>
-T min(T& a, T& b)
-{
-	if(a < b)
-		return a;
-	return b;
+	for (size_t i = 0; i < len; i++)
+	{
+		func(arr[i]);
+	}
 }
 
-template <typename T>
-T max(T& a, T& b)
-{
-	if(a > b)
-		return a;
-	return b;
-}
+
 #endif
