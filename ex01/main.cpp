@@ -6,7 +6,7 @@
 /*   By: gshekari <gshekari@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/10 17:54:50 by gshekari          #+#    #+#             */
-/*   Updated: 2026/07/16 15:42:36 by gshekari         ###   ########.fr       */
+/*   Updated: 2026/07/16 15:52:51 by gshekari         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,7 +27,7 @@ void remove_non_alphabetical(std::string &str)
 int main()
 {
 	std::cout << "\n--- Testing int array ---\n";
-	int num_array[] = {0, 1, 2, 3};
+	const int num_array[] = {0, 1, 2, 3};
 	iter(num_array, 4, print_arr<int>);
 	std::cout << "\n--- Testing string array ---\n";
 	std::string str[] = {"hello123", "wor54ld", "513!546"};
