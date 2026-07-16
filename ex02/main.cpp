@@ -1,14 +1,70 @@
-/* ************************************************************************** */
-/*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   main.cpp                                           :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: gshekari <gshekari@student.42.fr>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/07/10 17:54:50 by gshekari          #+#    #+#             */
-/*   Updated: 2026/07/15 21:22:46 by gshekari         ###   ########.fr       */
-/*                                                                            */
-/* ************************************************************************** */
+#include <iostream>
+#include "Array.hpp"
+#include <ctime>
+#include <cstdlib>
 
-#include "iter.hpp"
+#define MAX_VAL 3
+int main(int, char**)
+{
+	Array<int> numbers(MAX_VAL);
+	int* mirro
+#ifndef ARRAY_HPP
+#define ARRAY_HPP
 
+#include <iostream>
+#include <iomanip>
+
+
+template <typename T>
+class Array
+{
+r = new int[MAX_VAL];
+	srand(time(NULL));
+	for (int i = 0; i < MAX_VAL; i++)
+	{
+		const int value = rand();
+		numbers[i] = value;
+		mirror[i] = value;
+	}
+	for (int i = 0; i < MAX_VAL; i++)
+	{
+		std::cout << "number["<<i<<"]: " << numbers[i] << std::endl;
+	}
+	//SCOPE
+	// {
+	// 	Array<int> tmp = numbers;
+	// 	Array<int> test(tmp);
+	// }
+
+	// for (int i = 0; i < MAX_VAL; i++)
+	// {
+	// 	if (mirror[i] != numbers[i])
+	// 	{
+	// 		std::cerr << "didn't save the same value!!" << std::endl;
+	// 		return 1;
+	// 	}
+	// }
+	// try
+	// {
+	// 	numbers[-2] = 0;
+	// }
+	// catch(const std::exception& e)
+	// {
+	// 	std::cerr << e.what() << '\n';
+	// }
+	// try
+	// {
+	// 	numbers[MAX_VAL] = 0;
+	// }
+	// catch(const std::exception& e)
+	// {
+	// 	std::cerr << e.what() << '\n';
+	// }
+
+	// for (int i = 0; i < MAX_VAL; i++)
+	// {
+	// 	numbers[i] = rand();
+	// }
+	delete [] mirror;//
+	return 0;
+}
