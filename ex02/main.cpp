@@ -7,18 +7,7 @@
 int main(int, char**)
 {
 	Array<int> numbers(MAX_VAL);
-	int* mirro
-#ifndef ARRAY_HPP
-#define ARRAY_HPP
-
-#include <iostream>
-#include <iomanip>
-
-
-template <typename T>
-class Array
-{
-r = new int[MAX_VAL];
+	int* mirror = new int[MAX_VAL];
 	srand(time(NULL));
 	for (int i = 0; i < MAX_VAL; i++)
 	{
