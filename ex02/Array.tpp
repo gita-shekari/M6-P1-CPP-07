@@ -41,5 +41,17 @@ Array<T>::~Array()
 template<typename T>
 T& Array<T>::operator[](size_t idx)
 {
+	if(idx >= len || idx < 0)
+		throw OutOfTheBoundException();
 	return data[idx];
+}
+template<typename T>
+size_t Array<T>::size() const
+{
+	return len;
+}
+template<typename T>
+const char* Array<T>::OutOfTheBoundException::what() const throw()
+{
+	return "Index out of bounds";
 }

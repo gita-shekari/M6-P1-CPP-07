@@ -4,7 +4,7 @@
 
 #include <iostream>
 #include <iomanip>
-
+#include <exception>
 
 template <typename T>
 class Array
@@ -19,6 +19,14 @@ class Array
 		Array &operator=(const Array &other);
 		~Array();
 		T &operator[](size_t idx);
+		size_t size() const;
+
+	class OutOfTheBoundException : public std::exception
+	{
+		public:
+			const char* what() const throw();
+	};
 };
+
 #include "Array.tpp"
 #endif
